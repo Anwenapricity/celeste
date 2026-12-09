@@ -18,4 +18,12 @@
 .texture-pair figcaption { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; color: #b7b1bf; font-size: 11px; }
 .texture-pair figcaption span:last-child { color: #807d8b; font-size: 9px; letter-spacing: .1em; }
 .texture-note { font-size: 10px; color: #84828e; line-height: 1.9; margin-top: 18px; }
+@media (max-width: 760px) {
+    .texture-heading { flex-wrap: wrap; align-items: start; gap: 16px; }
+    .texture-regions { min-width: 0; flex-wrap: wrap; }
+    .texture-regions span { display: flex; align-items: center; min-height: 44px; padding-inline: 10px; font-size: .8125rem; }
+    .texture-pair { gap: 12px; }
+    .texture-pair figcaption { flex-wrap: wrap; gap: 4px 10px; }
+    .texture-note { font-size: .8125rem; }
+}
 @media (prefers-reduced-motion: reduce) { .texture-regions span { transition: none; } }

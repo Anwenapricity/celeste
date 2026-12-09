@@ -25,7 +25,7 @@
     function draw(time) {
         const elapsed = lastTime ? Math.min(time - lastTime, 64) : 16;
         lastTime = time;
-        const ease = 1 - Math.exp(-elapsed / 45);
+        const ease = 1 - Math.exp(-elapsed / 65);
         x += (targetX - x) * ease;
         y += (targetY - y) * ease;
         cursor.style.transform = `translate3d(${x}px, ${y}px, 0)`;
@@ -41,13 +41,14 @@
         const target = event.target;
         if (!enabled() || event.pointerType === 'touch' || event.buttons ||
             !(target instanceof Element) ||
-            target.closest('input, textarea, select, [contenteditable="true"], .comparison, dialog[open]') ||
+            target.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"]), .comparison, dialog[open]') ||
             document.querySelector('dialog[open]')) {
             hide();
             return;
         }
-        const mode = target.closest('.photo-link') ? 'photo' :
-            target.closest('a, button, summary, label, [role="button"]') ? 'action' : 'default';
+        const mode = target.closest('.photo-link, .album-stack') ? 'photo' :
+            target.closest('a, button, summary, label, [role="button"]') ? 'action' :
+            target.closest('h1, h2, h3, h4, p, figcaption, dt, dd') ? 'text' : 'default';
         cursor.dataset.mode = mode;
         targetX = event.clientX;
         targetY = event.clientY;

@@ -1,6 +1,6 @@
 /* Desktop introduction: equal space for computation and observation. */
 .about-editorial { background: #131519; padding: 100px 0 42px; }
-.about-editorial > .container { max-width: 1440px; padding-inline: 64px; }
+.about-editorial > .container { max-width: 1440px; padding-inline: var(--editorial-gutter); }
 .about-masthead { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding-bottom: 22px; border-bottom: 1px solid #ffffff24; }
 .about-masthead .work-kicker { margin: 0; }
 .about-masthead > span { color: #858995; font-size: 10px; letter-spacing: .12em; }
@@ -31,3 +31,12 @@
 .about-direction-link:focus-visible { outline: 1px solid #ded0b8; outline-offset: 5px; }
 .about-closing { display: flex; justify-content: space-between; gap: 24px; padding-top: 20px; border-top: 1px solid #ffffff20; color: #808591; font-size: 10px; letter-spacing: .1em; }
 @media (prefers-reduced-motion: reduce) { .about-direction-link span { transition: none; } }
+@media (max-width: 760px) {
+    .about-editorial { padding-top: 68px; }
+    .about-layout { grid-template-columns: minmax(0, 1fr); gap: 42px; padding-block: 34px; }
+    .about-story { padding-right: 0; }
+    .about-masthead, .about-closing { flex-wrap: wrap; gap: 8px 20px; }
+    .about-prose, .about-practice > p { font-size: 1rem; line-height: 1.85; color: var(--reading-secondary); }
+    .about-facts > div, .about-direction-link { font-size: .875rem; }
+    .about-direction-link { min-height: 44px; }
+}

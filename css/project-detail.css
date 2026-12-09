@@ -1,8 +1,8 @@
 /* Desktop case-study layout. Shares the homepage's image, controls and footer. */
 .project-page { background: #131519; }
 .project-page nav { background: #131519ed; }
-.detail-container { max-width: 1440px; padding: 0 64px; margin: 0 auto; }
-.project-page section { padding: 0; scroll-margin-top: 110px; }
+.detail-container { max-width: 1440px; padding-inline: var(--editorial-gutter); margin-inline: auto; }
+.project-page section { padding: 0; scroll-margin-top: var(--anchor-offset); }
 .detail-opening { padding: 150px 0 0; }
 .detail-eyebrow { display: flex; align-items: center; justify-content: space-between; color: #aaa4ba; font-size: 10px; letter-spacing: .18em; }
 .concept-badge { border: 1px solid #ffffff25; padding: 6px 10px; font-size: 9px; letter-spacing: .08em; }
@@ -63,4 +63,27 @@
 .detail-next-project strong { grid-column: 1; font-size: 24px; font-weight: 400; color: #dcd7cf; }
 .detail-next-project > span:last-child { grid-column: 2; grid-row: 1 / 3; align-self: center; font-size: 30px; color: #baa992; transition: transform .2s; }
 .detail-next-project:hover > span:last-child { transform: translate(3px, -3px); }
+@media (max-width: 760px) {
+    .detail-opening { padding-top: 132px; }
+    .detail-eyebrow { flex-wrap: wrap; gap: 8px 20px; }
+    .detail-title-row, .detail-demo-layout, .project-page .detail-evidence { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    .detail-title-row { margin: 32px 0; }
+    .detail-title-row h1 { font-size: clamp(2.25rem, 8vw, 3.125rem); }
+    .detail-metadata { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: 18px; }
+    .detail-metadata dt { font-size: .75rem; }
+    .detail-metadata dd, .detail-text-link { font-size: .875rem; }
+    .detail-text-link { min-height: 44px; }
+    .detail-section-heading { margin-top: 56px; }
+    .detail-observation { padding: 18px 0 0; border: 0; border-top: 1px solid #ffffff20; }
+    .detail-heading-split { flex-direction: column; align-items: start; gap: 8px; }
+    .detail-process { grid-template-columns: minmax(0, 1fr); }
+    .detail-process li, .detail-process li:first-child, .detail-process li:last-child { padding: 22px 0; }
+    .detail-process li + li { border-left: 0; border-top: 1px solid #ffffff16; }
+    .process-top { margin-bottom: 16px; }
+    .detail-process h3 + p { max-width: 45ch; }
+    .detail-intro > p + p, .detail-process h3 + p, .detail-evidence h2 + p, .detail-evidence-list dd { font-size: 1rem; line-height: 1.85; color: var(--reading-secondary); }
+    .project-page .detail-evidence { padding: 56px 0; }
+    .detail-next { flex-wrap: wrap; gap: 12px 24px; }
+    .detail-next > a:last-child { display: inline-flex; align-items: center; min-height: 44px; }
+}
 @media (prefers-reduced-motion: reduce) { .project-page .detection-box, .detail-next-project > span:last-child { transition: none; } }

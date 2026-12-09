@@ -4,17 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Celeste 的个人主页。用算法理解世界，用镜头记录世界，探索计算机视觉与摄影创作。">
-    <link rel="preload" as="image" href="images/hero/celeste-mountain-concept-v1.png">
     <title>个人主页 | Celeste</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css?v=2">
-    <link rel="stylesheet" href="css/editorial.css?v=2">
-    <link rel="stylesheet" href="css/projects.css?v=5">
+    <link rel="stylesheet" href="css/editorial.css?v=12">
+    <link rel="stylesheet" href="css/projects.css?v=7">
     <link rel="stylesheet" href="css/scrollbar.css?v=2">
-    <link rel="stylesheet" href="css/photography.css?v=6">
-    <link rel="stylesheet" href="css/about.css">
-    <link rel="stylesheet" href="css/connect.css?v=7">
-    <link rel="stylesheet" href="css/cursor.css?v=1">
+    <link rel="stylesheet" href="css/photography.css?v=12">
+    <link rel="stylesheet" href="css/about.css?v=2">
+    <link rel="stylesheet" href="css/connect.css?v=9">
+    <link rel="stylesheet" href="css/cursor.css?v=2">
+    <link rel="stylesheet" href="css/typography.css?v=5">
 </head>
 <body>
     <!-- 导航栏 -->
@@ -33,18 +33,19 @@
 
     <!-- 英雄区域 -->
     <section class="hero" id="home" aria-labelledby="hero-title">
-        <img class="hero-backdrop" src="images/hero/celeste-mountain-concept-v1.png" alt="" fetchpriority="high" width="1672" height="941">
+        <canvas class="hero-aperture" aria-hidden="true"></canvas>
         <div class="container">
             <div class="hero-content">
                 <figure class="hero-portrait">
                     <div class="hero-portrait-frame">
-                        <img src="images/avatar.jpg" alt="Celeste 的个人头像" width="3474" height="3474" decoding="async">
+                        <img src="images/previews/./avatar-480.webp" alt="Celeste 的个人头像" width="3474" height="3474" decoding="async">
                     </div>
                     <figcaption>CELESTE <span>代码与光影之间</span></figcaption>
                 </figure>
                 <div class="hero-text">
+                    <canvas class="hero-network" aria-hidden="true"></canvas>
                     <p class="hero-eyebrow">COMPUTER VISION & PHOTOGRAPHY</p>
-                    <h1 id="hero-title">Celeste<span>.</span></h1>
+                    <h1 id="hero-title"><img class="hero-signature" src="images/hero/celeste-signature.webp" alt="celeste" width="960" height="298"></h1>
                     <h2>用算法理解世界，<br>用镜头记录世界。</h2>
                     <p class="hero-description">算法工程师 & 摄影师<br>在代码与光影之间，探索视觉的更多可能。</p>
                     <div class="hero-actions">
@@ -56,7 +57,6 @@
         </div>
         <div class="hero-footnote container">
             <a href="#about" class="hero-scroll"><span aria-hidden="true">↓</span> 向下探索</a>
-            <span class="hero-image-note">山海之间 <span aria-hidden="true">/</span> AI 概念影像</span>
         </div>
     </section>
 
@@ -102,171 +102,171 @@
     </section>
 
     <!-- 算法项目：当前使用概念素材，后续替换为真实项目 -->
-    <section id="projects" class="work-section" aria-labelledby="work-title">
+    <section id="projects" class="work-section portfolio-section" aria-labelledby="work-title">
         <div class="container">
-            <header class="work-heading">
+            <header class="work-heading portfolio-heading">
                 <div>
-                    <p class="work-kicker">SELECTED EXPLORATIONS / 01—03</p>
+                    <p class="work-kicker">COMPUTER VISION / 算法项目</p>
                     <h2 id="work-title">让视觉，被理解。</h2>
                 </div>
-                <p>算法探索 · Computer Vision<br>从识别画面中的目标，到看清被忽略的细节。</p>
+                <p>从定位目标、辨认细节，到理解整个场景。<br>在三个演示里体验计算机视觉。</p>
             </header>
-            <article id="detection" class="work-case" aria-labelledby="detection-title">
-                <div class="work-media">
-                    <figure class="work-visual">
-                        <img src="images/projects/detection-editorial-v1.png" alt="雨后城市街道中的汽车与行人，叠加手工绘制的目标检测示意框" width="1536" height="1024" loading="lazy">
-                        <figcaption>OBJECT DETECTION / CONCEPT</figcaption>
-                        <div class="detection-box detection-car" data-label="CAR" aria-hidden="true"></div>
-                        <div class="detection-box detection-person-one" data-label="PERSON" aria-hidden="true"></div>
-                        <div class="detection-box detection-person-two" data-label="PERSON" aria-hidden="true"></div>
-                        <div class="detection-box detection-car-back" data-label="CAR" aria-hidden="true"></div>
-                    </figure>
-                    <div class="work-toolbar">
-                        <span>城市街景 · AI 概念影像</span>
-                        <label><input class="detection-toggle" type="checkbox" checked>显示检测框示意</label>
+            <div class="work-shelf">
+                <article id="detection" class="work-case" aria-labelledby="detection-title">
+                    <div class="work-media">
+                        <figure class="work-visual">
+                            <img src="images/previews/projects/detection-editorial-v1-1920.webp" alt="雨后城市街道中的汽车与行人，叠加手工绘制的目标检测示意框" width="1536" height="1024" loading="lazy">
+                            <div class="detection-box detection-car" data-label="CAR" aria-hidden="true"></div>
+                            <div class="detection-box detection-person-one" data-label="PERSON" aria-hidden="true"></div>
+                            <div class="detection-box detection-person-two" data-label="PERSON" aria-hidden="true"></div>
+                            <div class="detection-box detection-car-back" data-label="CAR" aria-hidden="true"></div>
+                        </figure>
+                        <div class="work-toolbar">
+                            <span>AI 概念图</span>
+                            <label><input class="detection-toggle" type="checkbox" checked>显示检测框示意</label>
+                        </div>
                     </div>
-                </div>
-                <div class="work-copy">
-                    <p class="work-number"><span>01</span> PERCEPTION</p>
-                    <h3 id="detection-title">从像素，到感知。</h3>
-                    <p class="work-description">目标检测 / Object Detection<br>在复杂的街景中定位车辆与行人，让画面中的目标拥有清晰的边界。探索场景理解与视觉感知的表达方式。</p>
-                    <ul class="work-tags" aria-label="相关技术"><li>Python</li><li>PyTorch</li><li>YOLO</li><li>OpenCV</li></ul>
-                    <a class="work-case-link" href="projects/detection.html">走进这项探索 <span aria-hidden="true">↗</span></a>
-                    <details class="work-details">
-                        <summary>关于这项探索</summary>
-                        <p>关注目标定位、类别识别与检测结果的可视化。当前画面使用 AI 生成街景，边框为手工布置的视觉示意；真实模型结果与项目资料将在后续补充。</p>
-                    </details>
-                </div>
-            </article>
-            <article id="resolution" class="work-case work-case-reverse" aria-labelledby="resolution-title">
-                <div class="work-media">
-                    <figure class="work-visual comparison">
-                        <img src="images/projects/texture-editorial-v1.png" alt="木质建筑与瓦片的清晰纹理，作为清晰度对比概念素材" width="1536" height="1024" loading="lazy">
-                        <div class="compare-soft" aria-hidden="true"><img src="images/projects/texture-editorial-v1.png" alt="" width="1536" height="1024" loading="lazy"></div>
-                        <figcaption>IMAGE RESTORATION / CONCEPT</figcaption>
-                        <span class="compare-label compare-label-before">柔化示意</span>
-                        <span class="compare-label compare-label-after">清晰素材</span>
-                        <span class="compare-line" aria-hidden="true"></span>
-                        <input class="compare-control" type="range" min="0" max="100" step="any" value="50" aria-label="调整清晰度对比位置" aria-describedby="comparison-note">
-                    </figure>
-                    <div class="work-toolbar"><span>建筑细节 · AI 概念影像</span><span>↔ 拖动分界线，探索细节</span></div>
-                </div>
-                <div class="work-copy">
-                    <p class="work-number"><span>02</span> RESTORATION</p>
-                    <h3 id="resolution-title">让细节，重新浮现。</h3>
-                    <p class="work-description">图像超分辨率 / Super Resolution<br>从屋檐的轮廓，到木纹的肌理，关注图像中的微小细节。探索清晰度、纹理与视觉观感之间的关系。</p>
-                    <ul class="work-tags" aria-label="相关技术"><li>PyTorch</li><li>ESRGAN</li><li>Image Processing</li></ul>
-                    <a class="work-case-link" href="projects/resolution.html">走进这项探索 <span aria-hidden="true">↗</span></a>
-                    <details class="work-details">
-                        <summary>关于这项探索</summary>
-                        <p id="comparison-note">当前对比由同一张 AI 概念图及其柔化版本构成，仅用于展示交互与视觉风格，并非模型重建结果。可拖动分界线，或聚焦画面后使用方向键调整。</p>
-                    </details>
-                </div>
-            </article>
-            <article id="segmentation" class="work-case" aria-labelledby="segmentation-title">
-                <div class="work-media">
-                    <figure class="work-visual segmentation-visual">
-                        <img src="images/projects/segmentation-editorial-v1.png" alt="雨后街景的语义分割概念图：左半为自然画面，右半以紫色、沙金色、绿色与蓝色区分道路、建筑、植被和天空" width="1536" height="1024" loading="lazy" decoding="async">
-                        <figcaption>SEMANTIC SEGMENTATION / CONCEPT</figcaption>
-                        <span class="compare-label compare-label-before">自然画面</span>
-                        <span class="compare-label compare-label-after">分割示意</span>
-                    </figure>
-                    <div class="work-toolbar segmentation-toolbar"><span>场景解析 · AI 概念影像</span><ul class="segmentation-legend" aria-label="语义类别示意"><li><i class="segment-road" aria-hidden="true"></i>道路</li><li><i class="segment-building" aria-hidden="true"></i>建筑</li><li><i class="segment-vegetation" aria-hidden="true"></i>植被</li><li><i class="segment-sky" aria-hidden="true"></i>天空</li></ul></div>
-                </div>
-                <div class="work-copy">
-                    <p class="work-number"><span>03</span> SEGMENTATION</p>
-                    <h3 id="segmentation-title">让每个像素，有所归属。</h3>
-                    <p class="work-description">语义分割 / Semantic Segmentation<br>从识别目标到理解区域，为画面中的像素赋予语义类别。探索道路、建筑与植被之间的边界，让场景结构逐渐清晰。</p>
-                    <ul class="work-tags" aria-label="相关技术"><li>PyTorch</li><li>U-Net</li><li>DeepLabV3+</li><li>Scene Parsing</li></ul>
-                    <a class="work-case-link" href="projects/segmentation.html">走进这项探索 <span aria-hidden="true">↗</span></a>
-                    <details class="work-details">
-                        <summary>关于这项探索</summary>
-                        <p>关注像素级分类、区域边界与场景解析。当前街景及彩色分区均由 AI 生成，作为语义分割的视觉概念示意，并非模型预测或精确标注；真实项目、模型与评估结果将在后续补充。</p>
-                    </details>
-                </div>
-            </article>
-            <p class="work-note">概念展示 / 图片由 AI 生成，检测框、清晰度对比与语义分区均为视觉示意。真实项目成果待补充。</p>
+                    <div class="work-copy">
+                        <h3 id="detection-title">目标检测</h3>
+                        <p class="work-description">在复杂街景中定位车辆与行人。</p>
+                        <a class="work-case-link" href="projects/detection.html">查看目标检测演示 <span aria-hidden="true">↗</span></a>
+                        <details class="work-details">
+                            <summary>技术与示意</summary>
+                            <p>关注目标定位、类别识别与检测结果的可视化。当前画面使用 AI 生成街景，边框为手工布置的视觉示意；真实模型结果与项目资料将在后续补充。</p>
+                            <ul class="work-tags" aria-label="相关技术"><li>Python</li><li>PyTorch</li><li>YOLO</li><li>OpenCV</li></ul>
+                        </details>
+                    </div>
+                </article>
+                <article id="resolution" class="work-case work-case-reverse" aria-labelledby="resolution-title">
+                    <div class="work-media">
+                        <figure class="work-visual comparison">
+                            <img src="images/previews/projects/texture-editorial-v1-1920.webp" alt="木质建筑与瓦片的清晰纹理，作为清晰度对比概念素材" width="1536" height="1024" loading="lazy">
+                            <div class="compare-soft" aria-hidden="true"><img src="images/previews/projects/texture-editorial-v1-1920.webp" alt="" width="1536" height="1024" loading="lazy"></div>
+                            <span class="compare-label compare-label-before">柔化示意</span>
+                            <span class="compare-label compare-label-after">清晰素材</span>
+                            <span class="compare-line" aria-hidden="true"></span>
+                            <input class="compare-control" type="range" min="0" max="100" step="any" value="50" aria-label="调整清晰度对比位置" aria-describedby="comparison-note">
+                        </figure>
+                        <div class="work-toolbar"><span>AI 概念图</span><span>拖动分界线对比</span></div>
+                    </div>
+                    <div class="work-copy">
+                        <h3 id="resolution-title">图像超分辨率</h3>
+                        <p class="work-description">对比屋檐轮廓与木纹的清晰度。</p>
+                        <a class="work-case-link" href="projects/resolution.html">试用清晰度对比 <span aria-hidden="true">↗</span></a>
+                        <details class="work-details">
+                            <summary>技术与示意</summary>
+                            <p id="comparison-note">当前对比由同一张 AI 概念图及其柔化版本构成，仅用于展示交互与视觉风格，并非模型重建结果。可拖动分界线，或聚焦画面后使用方向键调整。</p>
+                            <ul class="work-tags" aria-label="相关技术"><li>PyTorch</li><li>ESRGAN</li><li>Image Processing</li></ul>
+                        </details>
+                    </div>
+                </article>
+                <article id="segmentation" class="work-case" aria-labelledby="segmentation-title">
+                    <div class="work-media">
+                        <figure class="work-visual segmentation-visual">
+                            <img src="images/previews/projects/segmentation-editorial-v1-1920.webp" alt="雨后街景的语义分割概念图：左半为自然画面，右半以紫色、沙金色、绿色与蓝色区分道路、建筑、植被和天空" width="1536" height="1024" loading="lazy" decoding="async">
+                            <span class="compare-label compare-label-before">自然画面</span>
+                            <span class="compare-label compare-label-after">分割示意</span>
+                        </figure>
+                        <div class="work-toolbar segmentation-toolbar"><span>AI 概念图</span><ul class="segmentation-legend" aria-label="语义类别示意"><li><i class="segment-road" aria-hidden="true"></i>道路</li><li><i class="segment-building" aria-hidden="true"></i>建筑</li><li><i class="segment-vegetation" aria-hidden="true"></i>植被</li><li><i class="segment-sky" aria-hidden="true"></i>天空</li></ul></div>
+                    </div>
+                    <div class="work-copy">
+                        <h3 id="segmentation-title">语义分割</h3>
+                        <p class="work-description">用颜色区分道路、建筑、植被和天空。</p>
+                        <a class="work-case-link" href="projects/segmentation.html">查看场景分割演示 <span aria-hidden="true">↗</span></a>
+                        <details class="work-details">
+                            <summary>技术与示意</summary>
+                            <p>关注像素级分类、区域边界与场景解析。当前街景及彩色分区均由 AI 生成，作为语义分割的视觉概念示意，并非模型预测或精确标注；真实项目、模型与评估结果将在后续补充。</p>
+                            <ul class="work-tags" aria-label="相关技术"><li>PyTorch</li><li>U-Net</li><li>DeepLabV3+</li><li>Scene Parsing</li></ul>
+                        </details>
+                    </div>
+                </article>
+            </div>
+            <p class="work-note">图片由 AI 生成，检测框、清晰度对比与语义分区均为示意。</p>
         </div>
     </section>
 
-    <section id="photography" class="photo-section" aria-labelledby="photo-title">
+    <section id="photography" class="photo-section portfolio-section" aria-labelledby="photo-title">
         <div class="container">
-            <header class="photo-heading">
-                <div><p class="work-kicker">VISUAL JOURNAL / PHOTOGRAPHY</p><h2 id="photo-title">把瞬间，留给光影。</h2></div>
-                <p>在不同的世界里，寻找同样动人的光。<br>关于陪伴、色彩，以及那些值得停留的片刻。</p>
+            <header class="photo-heading portfolio-heading">
+                <div><p class="work-kicker">VISUAL JOURNAL / 摄影作品</p><h2 id="photo-title">把瞬间，留给光影。</h2></div>
+                <div class="photo-heading-copy">
+                    <p>在不同的世界里，寻找同样动人的光。<br>关于陪伴、色彩，以及那些值得停留的片刻。</p>
+                    <a class="photo-gallery-link" href="gallery.html#collection">浏览全部影像 <span aria-hidden="true">↗</span></a>
+                </div>
             </header>
-            <div class="photo-series"><span>01 / FEATURED · 精选影像</span><span>虚拟摄影 · 原神 / 05</span></div>
-            <figure class="photo-feature">
-<a class="photo-link" href="images/photography/selected/20260314172351.png" data-title="月下同行" data-caption="星夜 · 双人取景 / 原神 · 虚拟摄影" aria-label="放大查看：月下同行"><img src="images/photography/selected/20260314172351.png" alt="蓝色星空与月光下，两位角色站在山巅" width="2560" height="1440" loading="lazy" decoding="async"><span class="photo-open" aria-hidden="true">↗</span></a>
-                <figcaption><p class="photo-index">Featured / 01</p><h3>月下同行</h3><p>让天空多留一点。<br>让同行的人，成为画面的重心。</p><span class="photo-category">星夜 / 陪伴 / 留白</span></figcaption>
-            </figure>
-            <div class="photo-grid">
-                <figure><a class="photo-link" href="images/photography/selected/20250302114908.png" data-title="把黄昏留住" data-caption="暖光 · 双人取景 / 原神 · 虚拟摄影" aria-label="放大查看：把黄昏留住"><img src="images/photography/selected/20250302114908.png" alt="夕阳映照树林，两位角色并肩坐在岩石上" width="2560" height="1440" loading="lazy" decoding="async"><span class="photo-open" aria-hidden="true">↗</span></a><figcaption><h3>把黄昏留住</h3><span>02 / 暖光 · 双人取景</span></figcaption></figure>
-                <figure><a class="photo-link" href="images/photography/selected/20250302123530.png" data-title="海风来信" data-caption="晴日 · 人物取景 / 原神 · 虚拟摄影" aria-label="放大查看：海风来信"><img src="images/photography/selected/20250302123530.png" alt="蓝天海岸边，两位角色在木屋旁交谈" width="2560" height="1440" loading="lazy" decoding="async"><span class="photo-open" aria-hidden="true">↗</span></a><figcaption><h3>海风来信</h3><span>03 / 晴日 · 人物取景</span></figcaption></figure>
-                <figure><a class="photo-link" href="images/photography/selected/20260118142256.png" data-title="暮色里的队列" data-caption="群像 · 场景取景 / 原神 · 虚拟摄影" aria-label="放大查看：暮色里的队列"><img src="images/photography/selected/20260118142256.png" alt="暖色暮光中的广场，五位小小的角色排列站立" width="2560" height="1440" loading="lazy" decoding="async"><span class="photo-open" aria-hidden="true">↗</span></a><figcaption><h3>暮色里的队列</h3><span>04 / 群像 · 场景取景</span></figcaption></figure>
-                <figure><a class="photo-link" href="images/photography/selected/20260927204848.png" data-title="冰蓝的凝望" data-caption="冷光 · 人物特写 / 原神 · 虚拟摄影" aria-label="放大查看：冰蓝的凝望"><img src="images/photography/selected/20260927204848.png" alt="冰蓝色背景前，戴着冠饰的角色正面肖像" width="2560" height="1440" loading="lazy" decoding="async"><span class="photo-open" aria-hidden="true">↗</span></a><figcaption><h3>冰蓝的凝望</h3><span>05 / 冷光 · 人物特写</span></figcaption></figure>
+            <div class="album-shelf">
+                <!-- BEGIN GENERATED ALBUMS -->
+                <article class="album-card">
+                    <a class="album-entry" href="gallery.html#album-selected" draggable="false">
+                        <span class="album-stack" aria-hidden="true"><span class="album-frame">
+                            <img class="album-layer album-layer-rear" src="images/previews/photography/selected/20250302123530-480.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                            <img class="album-layer album-layer-middle" src="images/previews/photography/selected/20250302114908-480.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                            <img class="album-layer album-layer-cover" src="images/previews/photography/selected/20260314172351-480.webp" srcset="images/previews/photography/selected/20260314172351-480.webp 480w, images/previews/photography/selected/20260314172351-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        </span></span>
+                        <div class="album-label">
+                            <div><h3>精选影像</h3><span class="album-count">5 张照片</span></div>
+                            <span class="album-arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                    <span class="album-announcement" role="status"></span>
+                    <template class="album-photos">
+                        <img src="images/previews/photography/selected/20260314172351-480.webp" srcset="images/previews/photography/selected/20260314172351-480.webp 480w, images/previews/photography/selected/20260314172351-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        <img src="images/previews/photography/selected/20250302114908-480.webp" srcset="images/previews/photography/selected/20250302114908-480.webp 480w, images/previews/photography/selected/20250302114908-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        <img src="images/previews/photography/selected/20250302123530-480.webp" srcset="images/previews/photography/selected/20250302123530-480.webp 480w, images/previews/photography/selected/20250302123530-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        <img src="images/previews/photography/selected/20260118142256-480.webp" srcset="images/previews/photography/selected/20260118142256-480.webp 480w, images/previews/photography/selected/20260118142256-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        <img src="images/previews/photography/selected/20260927204848-480.webp" srcset="images/previews/photography/selected/20260927204848-480.webp 480w, images/previews/photography/selected/20260927204848-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                    </template>
+                </article>
+                <article class="album-card">
+                    <a class="album-entry" href="gallery.html#album-together" draggable="false">
+                        <span class="album-stack" aria-hidden="true"><span class="album-frame">
+                            <img class="album-layer album-layer-rear" src="images/previews/photography/together/20260314165300-480.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                            <img class="album-layer album-layer-middle" src="images/previews/photography/together/20230702163952-480.webp" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                            <img class="album-layer album-layer-cover" src="images/previews/photography/together/20230702163441-480.webp" srcset="images/previews/photography/together/20230702163441-480.webp 480w, images/previews/photography/together/20230702163441-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        </span></span>
+                        <div class="album-label">
+                            <div><h3>与你同行</h3><span class="album-count">5 张照片</span></div>
+                            <span class="album-arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                    <span class="album-announcement" role="status"></span>
+                    <template class="album-photos">
+                        <img src="images/previews/photography/together/20230702163441-480.webp" srcset="images/previews/photography/together/20230702163441-480.webp 480w, images/previews/photography/together/20230702163441-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        <img src="images/previews/photography/together/20230702163952-480.webp" srcset="images/previews/photography/together/20230702163952-480.webp 480w, images/previews/photography/together/20230702163952-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        <img src="images/previews/photography/together/20260314165300-480.webp" srcset="images/previews/photography/together/20260314165300-480.webp 480w, images/previews/photography/together/20260314165300-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        <img src="images/previews/photography/together/20260314171233-480.webp" srcset="images/previews/photography/together/20260314171233-480.webp 480w, images/previews/photography/together/20260314171233-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                        <img src="images/previews/photography/together/20260314171713-480.webp" srcset="images/previews/photography/together/20260314171713-480.webp 480w, images/previews/photography/together/20260314171713-1440.webp 1440w" sizes="(min-width: 761px) 44vw, 88vw" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+                    </template>
+                </article>
+                <!-- END GENERATED ALBUMS -->
             </div>
-            <div class="photo-screening" role="region" aria-roledescription="轮播" aria-labelledby="screening-title">
-                <div class="photo-series"><span>02 / SCREENING ROOM · 放映室</span><span>A story in five frames</span></div>
-                <header class="screening-heading"><p class="photo-index">Screening / 02</p><h3 id="screening-title">与你同行。</h3><p class="screening-intro">从日落到星夜，<br>把沿途的光，与你分享。</p><span class="photo-category">日落 / 同行 / 星夜</span></header>
-                <div class="screening-stage">
-                    <a class="photo-link screening-slide is-current" href="images/photography/together/20230702163441.png" data-title="海与花的晚霞" data-caption="花海 · 落日 / 与你同行 · 原神" aria-label="放大查看：海与花的晚霞" >
-                        <img src="images/photography/together/20230702163441.png" alt="两位角色并肩坐在发光花丛中，眺望粉紫色海上晚霞" width="2560" height="1440" loading="lazy" decoding="async">
-                        <span class="photo-open" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="photo-link screening-slide" href="images/photography/together/20230702163952.png" data-title="等一场金色日落" data-caption="山野 · 暖光 / 与你同行 · 原神" aria-label="放大查看：等一场金色日落" inert aria-hidden="true">
-                        <img src="images/photography/together/20230702163952.png" alt="两位角色在山坡木舟中眺望金色夕阳与远山" width="2560" height="1440" loading="lazy" decoding="async">
-                        <span class="photo-open" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="photo-link screening-slide" href="images/photography/together/20260314165300.png" data-title="晚风停在秋千上" data-caption="秋千 · 陪伴 / 与你同行 · 原神" aria-label="放大查看：晚风停在秋千上" inert aria-hidden="true">
-                        <img src="images/photography/together/20260314165300.png" alt="蓝紫色林间，两位角色坐在挂着星饰的秋千上" width="2560" height="1440" loading="lazy" decoding="async">
-                        <span class="photo-open" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="photo-link screening-slide" href="images/photography/together/20260314171233.png" data-title="向晴空远行" data-caption="晴空 · 远望 / 与你同行 · 原神" aria-label="放大查看：向晴空远行" inert aria-hidden="true">
-                        <img src="images/photography/together/20260314171233.png" alt="蓝发角色站在高处，远望蓝天、白云和山峦" width="2560" height="1440" loading="lazy" decoding="async">
-                        <span class="photo-open" aria-hidden="true">↗</span>
-                    </a>
-                    <a class="photo-link screening-slide" href="images/photography/together/20260314171713.png" data-title="夜色里的合影" data-caption="星夜 · 双人 / 与你同行 · 原神" aria-label="放大查看：夜色里的合影" inert aria-hidden="true">
-                        <img src="images/photography/together/20260314171713.png" alt="蓝色夜空与建筑前，两位角色并肩合影" width="2560" height="1440" loading="lazy" decoding="async">
-                        <span class="photo-open" aria-hidden="true">↗</span>
-                    </a>
-                </div>
-                <div class="screening-progress" aria-hidden="true"><span></span></div>
-                <div class="screening-bar">
-                    <div class="screening-caption"><span class="screening-count">01 / 05</span><div><h4 class="screening-name">海与花的晚霞</h4><p class="screening-detail">花海 · 落日 / 与你同行 · 原神</p></div></div>
-                    <div class="screening-controls"><button type="button" class="screening-prev" aria-label="放映上一张">←</button><button type="button" class="screening-play" aria-label="暂停自动放映">暂停放映 Ⅱ</button><button type="button" class="screening-next" aria-label="放映下一张">→</button></div>
-                </div>
-                <p class="screening-status" role="status"></p>
-                <div class="screening-filmstrip" aria-label="选择放映作品">
-                    <button class="screening-thumb" type="button" aria-label="放映第 1 张：海与花的晚霞" aria-pressed="true"><img src="images/photography/together/20230702163441.png" alt="" width="2560" height="1440" loading="lazy"><span>01</span></button>
-                    <button class="screening-thumb" type="button" aria-label="放映第 2 张：等一场金色日落" aria-pressed="false"><img src="images/photography/together/20230702163952.png" alt="" width="2560" height="1440" loading="lazy"><span>02</span></button>
-                    <button class="screening-thumb" type="button" aria-label="放映第 3 张：晚风停在秋千上" aria-pressed="false"><img src="images/photography/together/20260314165300.png" alt="" width="2560" height="1440" loading="lazy"><span>03</span></button>
-                    <button class="screening-thumb" type="button" aria-label="放映第 4 张：向晴空远行" aria-pressed="false"><img src="images/photography/together/20260314171233.png" alt="" width="2560" height="1440" loading="lazy"><span>04</span></button>
-                    <button class="screening-thumb" type="button" aria-label="放映第 5 张：夜色里的合影" aria-pressed="false"><img src="images/photography/together/20260314171713.png" alt="" width="2560" height="1440" loading="lazy"><span>05</span></button>
-                </div>
-            </div>
-            <div class="photo-footer"><span>以游戏内取景，记录虚拟世界的光影。</span><a class="photo-gallery-link" href="gallery.html">浏览全部影像 ↗</a></div>
+            <p class="photo-footer">以游戏内取景，记录虚拟世界的光影。</p>
         </div>
     </section>
-
-    <dialog id="photo-viewer" class="photo-viewer" aria-labelledby="photo-viewer-title">
-        <div class="photo-viewer-top"><p>CELESTE / VISUAL JOURNAL</p><button class="photo-viewer-close" type="button" aria-label="关闭大图" autofocus>×</button></div>
-        <div class="photo-viewer-stage">
-            <button class="photo-prev" type="button" aria-label="上一张">←</button>
-            <div class="photo-viewer-image-wrap"><img class="photo-viewer-image" alt="" hidden><p class="photo-viewer-status" role="status">载入影像…</p></div>
-            <button class="photo-next" type="button" aria-label="下一张">→</button>
-        </div>
-        <div class="photo-viewer-bottom"><div aria-live="polite"><h3 id="photo-viewer-title"></h3><p class="photo-viewer-caption"></p></div><span class="photo-viewer-hint">← → 切换 · ESC 关闭</span><span class="photo-viewer-count"></span></div>
-    </dialog>
 
     <!-- 频道与联系：使用现有主页链接 -->
-    <section id="channels" class="channels-editorial" aria-labelledby="channels-title">
+    <section id="channels" class="channels-editorial portfolio-section" aria-labelledby="channels-title">
         <div class="container channels-layout">
-            <header class="channels-heading"><p class="work-kicker">ELSEWHERE / 我的频道</p><h2 id="channels-title">在别处，继续相遇。</h2><p>代码与光影之外，<br>也留一些空间，分享日常。</p></header>
+            <header class="channels-heading portfolio-heading">
+                <div><p class="work-kicker">ELSEWHERE / 我的频道</p><h2 id="channels-title">在别处，继续相遇。</h2></div>
+                <p>代码与光影之外，<br>也留一些空间，分享日常。</p>
+            </header>
             <div class="channel-entries">
-                    <a class="channel-entry channel-douyin" href="https://www.douyin.com/user/MS4wLjABAAAAw6_Jq4rDqlUKujFUvw0mjwTE8Y4uYuqJoKIQWO43oBYTd5_FlhU3qZ-PbOS7MP35?from_tab_name=main" target="_blank" rel="noopener noreferrer" aria-label="访问抖音主页（新标签页）"><span class="channel-badge" aria-hidden="true"><img src="images/icons/douyin.svg" alt="" width="32" height="32"></span><div><h3>抖音<span>DOUYIN</span></h3><p><span class="channel-format">短视频</span>在动态影像里相遇</p></div><span class="channel-action"><span class="channel-action-label">访问主页</span><span class="channel-arrow" aria-hidden="true">↗</span></span></a>
-                    <a class="channel-entry channel-bilibili" href="https://space.bilibili.com/1340190821" target="_blank" rel="noopener noreferrer" aria-label="访问哔哩哔哩主页（新标签页）"><span class="channel-badge" aria-hidden="true"><img src="images/icons/bilibili.svg" alt="" width="32" height="32"></span><div><h3>哔哩哔哩<span>BILIBILI</span></h3><p><span class="channel-format">视频社区</span>换一个窗口，继续探索</p></div><span class="channel-action"><span class="channel-action-label">访问主页</span><span class="channel-arrow" aria-hidden="true">↗</span></span></a>
-                    <a class="channel-entry channel-xiaohongshu" href="https://www.xiaohongshu.com/user/profile/5ec9413b000000000100457b" target="_blank" rel="noopener noreferrer" aria-label="访问小红书主页（新标签页）"><span class="channel-badge" aria-hidden="true"><img src="images/icons/xiaohongshu.svg" alt="" width="32" height="32"></span><div><h3>小红书<span>XIAOHONGSHU</span></h3><p><span class="channel-format">图文社区</span>让片刻，留在日常里</p></div><span class="channel-action"><span class="channel-action-label">访问主页</span><span class="channel-arrow" aria-hidden="true">↗</span></span></a>
+                <a class="channel-entry channel-douyin" href="https://www.douyin.com/user/MS4wLjABAAAAw6_Jq4rDqlUKujFUvw0mjwTE8Y4uYuqJoKIQWO43oBYTd5_FlhU3qZ-PbOS7MP35?from_tab_name=main" target="_blank" rel="noopener noreferrer" aria-label="访问抖音主页（新标签页）">
+                    <span class="channel-badge" aria-hidden="true"><img src="images/icons/douyin.svg" alt="" width="32" height="32"></span>
+                    <div><h3>抖音</h3><p>短视频</p></div>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="channel-entry channel-bilibili" href="https://space.bilibili.com/1340190821" target="_blank" rel="noopener noreferrer" aria-label="访问哔哩哔哩主页（新标签页）">
+                    <span class="channel-badge" aria-hidden="true"><img src="images/icons/bilibili.svg" alt="" width="32" height="32"></span>
+                    <div><h3>哔哩哔哩</h3><p>视频社区</p></div>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="channel-entry channel-xiaohongshu" href="https://www.xiaohongshu.com/user/profile/5ec9413b000000000100457b" target="_blank" rel="noopener noreferrer" aria-label="访问小红书主页（新标签页）">
+                    <span class="channel-badge" aria-hidden="true"><img src="images/icons/xiaohongshu.svg" alt="" width="32" height="32"></span>
+                    <div><h3>小红书</h3><p>图文社区</p></div>
+                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                </a>
             </div>
         </div>
     </section>
@@ -293,10 +293,10 @@
     </footer>
 
     <script src="js/main.js?v=4"></script>
+    <script src="js/hero-motion.js?v=6"></script>
     <script src="js/projects.js?v=2"></script>
     <script src="js/scrollbar.js"></script>
-    <script src="js/photography.js?v=2"></script>
-    <script src="js/screening.js"></script>
-    <script src="js/cursor.js?v=1"></script>
+    <script src="js/album-carousel.js?v=2"></script>
+    <script src="js/cursor.js?v=3"></script>
 </body>
 </html>
